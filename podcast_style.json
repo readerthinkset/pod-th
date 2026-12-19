@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY THAI",
+ "language": "Thai",
+ "native_label": "THAI",
+ "level": "A2",
+ "speaking": "kamlang phut",
+ "listening": "kamlang fang",
+ "host1": "TON",
+ "host2": "MALI",
+ "site": "velocitythai.com",
+ "accent": [
+  216,
+  180,
+  254
+ ],
+ "accent2": [
+  140,
+  80,
+  230
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": "translit",
+ "script_font": "NotoSansThai-Bold.ttf",
+ "shape": true,
+ "rtl": false,
+ "spaced": false,
+ "lang_tag": "th"
+}
